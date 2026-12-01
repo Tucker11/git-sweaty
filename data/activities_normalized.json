@@ -10307,5 +10307,31 @@
     "start_date_local": "2026-11-30T06:52:37Z",
     "type": "WeightTraining",
     "year": 2026
+  },
+  {
+    "date": "2026-11-30",
+    "distance": 5336.1,
+    "elevation_gain": 10.3,
+    "id": "21174379601",
+    "moving_time": 3671.0,
+    "name": "Evening Workout",
+    "raw_activity_type": "Workout",
+    "raw_type": "Workout",
+    "start_date_local": "2026-11-30T18:37:21Z",
+    "type": "Workout",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-01",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21181423448",
+    "moving_time": 3340.0,
+    "name": "Morning Weight Training",
+    "raw_activity_type": "WeightTraining",
+    "raw_type": "WeightTraining",
+    "start_date_local": "2026-12-01T07:09:47Z",
+    "type": "WeightTraining",
+    "year": 2026
   }
 ]

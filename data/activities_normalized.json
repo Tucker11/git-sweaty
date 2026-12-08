@@ -10398,5 +10398,18 @@
     "start_date_local": "2026-12-07T06:57:36Z",
     "type": "WeightTraining",
     "year": 2026
+  },
+  {
+    "date": "2026-12-07",
+    "distance": 4865.6,
+    "elevation_gain": 17.6,
+    "id": "21258305477",
+    "moving_time": 3854.0,
+    "name": "Evening Workout",
+    "raw_activity_type": "Workout",
+    "raw_type": "Workout",
+    "start_date_local": "2026-12-07T18:34:05Z",
+    "type": "Workout",
+    "year": 2026
   }
 ]

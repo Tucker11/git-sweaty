@@ -7289,6 +7289,15 @@
       "type": "Workout",
       "url": "https://www.strava.com/activities/21375066506",
       "year": 2026
+    },
+    {
+      "date": "2026-12-18",
+      "hour": 7,
+      "name": "Morning Weight Training",
+      "subtype": "WeightTraining",
+      "type": "WeightTraining",
+      "url": "https://www.strava.com/activities/21381688656",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -13523,6 +13532,15 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 3348.0
+        },
+        "2026-12-18": {
+          "activity_ids": [
+            "21381688656"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 3290.0
         }
       },
       "Workout": {
@@ -13897,7 +13915,7 @@
       }
     }
   },
-  "generated_at": "2026-12-17T19:34:43.914126+00:00",
+  "generated_at": "2026-12-18T19:33:39.747199+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/93365809",
   "repo": "Tucker11/git-sweaty",

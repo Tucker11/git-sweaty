@@ -10528,5 +10528,18 @@
     "start_date_local": "2026-12-17T19:05:41Z",
     "type": "Workout",
     "year": 2026
+  },
+  {
+    "date": "2026-12-18",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21381688656",
+    "moving_time": 3290.0,
+    "name": "Morning Weight Training",
+    "raw_activity_type": "WeightTraining",
+    "raw_type": "WeightTraining",
+    "start_date_local": "2026-12-18T07:09:27Z",
+    "type": "WeightTraining",
+    "year": 2026
   }
 ]
